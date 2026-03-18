@@ -2,16 +2,19 @@
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 @import "@fontsource-variable/geist";
+@import "@fontsource/inria-sans";
 
 @custom-variant dark (&:is(.dark *));
 
 @theme {
 
   /* colors */
+    --color-primary-background: #A79277;
+    --color-third-background:#FFFFFA;
   --color-background:#FFF9F1;
-  --color-primary: #A79277;
-  --color-secondary: #5E5344;
-  --color-cream:#FFFFFA;
+--color-brand-primary: #A79277;
+  --color-brand-text-primary: #5E5344;
+  --color-brand-cream:#FFFFFA;
 
   /* custom breakpoints */
   --breakpoint-mobile_small: 320px;
@@ -29,14 +32,13 @@
 
 html,
 body {
-  overflow-x: hidden;
-  /* font-family: var(--font-metropolics); */
-  background-color: var(--color-background);
-   /* background-color: #5c37c3; */
+  @apply px-10 ; /* left/right padding */
+  /* @apply mx-auto; */
+   /* margin auto (centered) */
 }
 
 :root {
-  --background:oklch(1 0 0);
+  --background:#FFF9F1;
   --foreground:oklch(0.145 0 0);
   --card:oklch(1 0 0);
   --card-foreground:oklch(0.145 0 0);
@@ -154,6 +156,39 @@ body {
     @apply bg-background text-foreground;
   }
   html {
-    @apply font-sans;
+    font-family: 'Inria Sans', sans-serif; 
   }
+  
+}
+
+@layer utilities {
+  .text-lg {
+    font-size: 34px;
+    font-weight: 700;
+    color: #A79277 ;/* primary color variable */
+    font-family: 'Inria Sans', sans-serif; /* ensure font applied */
+  }
+
+   .text-xl {
+    font-size: 34px;
+    font-weight: 700;
+    color: #5E5344 ;/* primary color variable */
+    font-family: 'Inria Sans', sans-serif; /* ensure font applied */
+  }
+
+  
+   .text-sm {
+    font-size: 20px;
+    font-weight: 700;
+    color: #A79277 ;/* primary color variable */
+    font-family: 'Inria Sans', sans-serif; /* ensure font applied */
+  }
+
+     .text-cream-sm {
+    font-size: 20px;
+    font-weight: 700;
+    color: #FFFFFA ;
+    font-family: 'Inria Sans', sans-serif; /* ensure font applied */
+  }
+
 }
