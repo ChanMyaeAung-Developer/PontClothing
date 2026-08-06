@@ -9,13 +9,15 @@ import {
   MenubarShortcut,
   MenubarTrigger,
 } from "@/components/ui/menubar"
+import { ThemeToggle } from "@/components/theme-toggle"
 import HomePage from "./home"
 export default function App() {
   return (
     <>
      <div className=" pt-10 w-full z-50 h-[100px] flex justify-between items-center gap-3">
-        <div>
+        <div className="flex items-center gap-4">
           <h1 className="text-lg">Pont - Clothing</h1>
+          <ThemeToggle />
         </div >
         <div className="flex-2 ">
          <Menubar className="w-172">

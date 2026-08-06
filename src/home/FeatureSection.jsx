@@ -53,7 +53,7 @@ export default function FeatureSection() {
     </div>
 
     <div className=' flex w-full my-20 gap-10'>
-        <div className='flex w-1/2 bg-[#fff] rounded-2xl border border-brand-text-primary overflow-hidden'>
+    <div className='flex w-1/2 bg-card rounded-2xl border border-brand-text-primary overflow-hidden'>
             <div className='flex-1 flex items-center justify-center'>
                 <div className='flex flex-col gap-10'>
                     <span className='text-xl font-bold flex gap-4'>Trendy Shirt <ShieldCheck size={40} /></span>
@@ -77,7 +77,7 @@ export default function FeatureSection() {
                     />
             </div>
         </div>
-       <div className='flex w-1/2 bg-[#fff] rounded-2xl border border-brand-text-primary overflow-hidden'>
+       <div className='flex w-1/2 bg-card rounded-2xl border border-brand-text-primary overflow-hidden'>
             <div className='flex-1 flex items-center justify-center'>
                 <div className='flex flex-col gap-10'>
                     <span className='text-xl font-bold flex gap-4'>Popular Top<ShieldCheck size={40} /></span>
